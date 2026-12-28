@@ -5,11 +5,11 @@
   },
   "updates": {
     "chinacar_pro": {
-      "latest_version_code": 18020,
-      "latest_version_name": "18.20",
-      "apk_url": "https://gorlanovv369--chinacar-bridge-web-app.us-east.modal.run/api/download/ChinaCarPRO_v18.20.apk",
-      "sha256": "a02e708f5f6bf6474cbef422912881aa1faa95fab01061b6a9481f151d96ea3b",
-      "changelog": "Автовыдача WRITE_SECURE_SETTINGS при установке по ADB, самовосстановление службы в SetupActivity, правки отображения лаунчера и словаря.",
+      "latest_version_code": 18039,
+      "latest_version_name": "18.39",
+      "apk_url": "https://gorlanovv369--chinacar-bridge-web-app.us-east.modal.run/api/download/ChinaCarPRO_v18.39.apk",
+      "sha256": "da6eb5c5813ef84e5844ebf89bcbbd00e128e09c2fe866170d8e6ea97c909fb8",
+      "changelog": "Усилена проверка обновлений (обязательный SHA-256 и сверка подписи APK).",
       "force_update": false
     }
   },
